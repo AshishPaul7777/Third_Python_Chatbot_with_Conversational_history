@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+*.sqlite3
+.streamlit/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+dist/
+build/
